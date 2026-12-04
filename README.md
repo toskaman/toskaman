@@ -37,6 +37,8 @@
   <a href="https://sawatell.shop/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/partner-sawatell-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/partner-sawatell-light.svg" /><img src="assets/partner-sawatell-dark.svg" alt="Hardware partner: Sawatell, Shelly H&amp;T Gen3, SONOFF SNZB-02LD and SNZB-06P sensors for the OpenBridge test bench" width="100%" /></picture></a>
   <br />
   <a href="https://www.lattepanda.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/partner-lattepanda-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/partner-lattepanda-light.svg" /><img src="assets/partner-lattepanda-dark.svg" alt="Hardware partner: LattePanda by DFRobot, LattePanda 3 Delta x86 single-board computer for the OpenBridge test bench" width="100%" /></picture></a>
+  <br />
+  <a href="https://www.kalea-informatique.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/partner-kalea-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/partner-kalea-light.svg" /><img src="assets/partner-kalea-dark.svg" alt="Hardware partner: Kalea Informatique, 7-port USB hub with an on/off button per port for the OpenBridge test bench" width="100%" /></picture></a>
 </p>
 
 <p align="center">
