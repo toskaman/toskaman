@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 170" width="900" height="170" role="img" aria-label="Hardware partner: RetroGear, Netherlands-based Circular Tech specialist in retro gaming and emulation handhelds, sending returned Anbernic handheld units to the OpenBridge test bench">
+  <defs>
+    <linearGradient id="s" x1="0" y1="0" x2="0" y2="1"><stop offset="0%" stop-color="#18181d"/><stop offset="100%" stop-color="#111114"/></linearGradient>
+    <linearGradient id="g" x1="0" y1="0" x2="1" y2="0"><stop offset="0%" stop-color="#22c5e8" stop-opacity="0"/><stop offset="50%" stop-color="#22c5e8" stop-opacity="0.85"/><stop offset="100%" stop-color="#22c5e8" stop-opacity="0"/></linearGradient>
+    <linearGradient id="l" x1="0" y1="0" x2="1" y2="1"><stop offset="0%" stop-color="#1d1d24"/><stop offset="100%" stop-color="#141418"/></linearGradient>
+    <clipPath id="c"><rect x="1" y="1" width="898" height="168" rx="12"/></clipPath>
+  </defs>
+  <g clip-path="url(#c)">
+    <rect width="900" height="170" fill="url(#s)"/>
+    <rect x="-140" y="0" width="160" height="2.4" fill="url(#g)"><animateTransform attributeName="transform" type="translate" values="0 0;1060 0;1060 0" keyTimes="0;0.4;1" dur="7s" repeatCount="indefinite"/></rect>
+  </g>
+  <rect x="1" y="1" width="898" height="168" rx="12" fill="none" stroke="#27272a" stroke-width="1.2"/>
+  <g aria-hidden="true">
+    <rect x="109" y="34" width="44" height="26" rx="6" fill="none" stroke="#22c5e8" stroke-width="2"/>
+    <rect x="122" y="39" width="18" height="16" rx="2" fill="#22c5e8" fill-opacity="0.18" stroke="#22c5e8" stroke-width="1.2"/>
+    <path d="M116.5 43.5 v7 M113 47 h7" stroke="#ededef" stroke-width="1.8" stroke-linecap="round"/>
+    <circle cx="145" cy="45.5" r="1.4" fill="#ffb224"/>
+    <circle cx="148.5" cy="48.5" r="1.4" fill="#3ecf8e"/>
+  </g>
+  <text x="131" y="96" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="28" font-weight="800" letter-spacing="-0.5" text-anchor="middle"><tspan fill="#ededef">Retro</tspan><tspan fill="#22c5e8">Gear</tspan></text>
+  <text x="131" y="120" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" letter-spacing="0.4" fill="#b4b4bd" text-anchor="middle">Europe's handheld specialist</text>
+  <line x1="262" y1="26" x2="262" y2="144" stroke="#27272a"/>
+  <text x="290" y="40" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="11" font-weight="600" letter-spacing="1" fill="#b4b4bd">CIRCULAR TECH · HANDHELDS</text>
+  <text x="290" y="76" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="21" font-weight="700" fill="#ededef">Anbernic emulation handhelds</text>
+  <text x="290" y="120" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="14.5" font-weight="600" fill="#ffb224">RetroGear · Netherlands · Circular Tech</text>
+  <text x="290" y="142" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" fill="#b4b4bd">Returned units for the OpenBridge bench</text>
+  <g transform="translate(650 26)">
+    <rect width="226" height="118" rx="14" fill="url(#l)" stroke="#22c5e8" stroke-opacity=".45"/>
+    <text x="16" y="26" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10.5" font-weight="600" letter-spacing="1" fill="#22c5e8">OPENBRIDGE · TEST BENCH</text>
+    <text x="16" y="52" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#ededef">Returned Anbernic units</text>
+    <text x="16" y="74" font-family="ui-sans-serif, -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif" font-size="13.5" font-weight="600" fill="#ededef">Circular retro hardware</text>
+    <g transform="translate(16 88)">
+      <rect width="176" height="20" rx="5" fill="#0a2218" stroke="#196143"/>
+      <circle cx="11" cy="10" r="3" fill="#ffb224"><animate attributeName="opacity" values="1;0.3;1" dur="2.4s" repeatCount="indefinite"/></circle>
+      <text x="20" y="14" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, 'Liberation Mono', monospace" font-size="10" font-weight="600" fill="#3ecf8e">HANDHELDS · INCOMING</text>
+    </g>
+  </g>
+</svg>
