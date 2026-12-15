@@ -39,10 +39,12 @@
   <a href="https://www.kalea-informatique.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/partner-kalea-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/partner-kalea-light.svg" /><img src="assets/partner-kalea-dark.svg" alt="Hardware partner: Kalea Informatique, 7-port USB hub with an on/off button per port for the OpenBridge test bench" width="100%" /></picture></a>
   <br />
   <a href="https://retrogear.gg/?ref=openbridge-github"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/partner-retrogear-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/partner-retrogear-light.svg" /><img src="assets/partner-retrogear-dark.svg" alt="Hardware partner: RetroGear, Netherlands-based Circular Tech specialist in retro gaming and emulation handhelds, sending returned Anbernic handheld units to the OpenBridge test bench (hardware on its way)" width="100%" /></picture></a>
+  <br />
+  <a href="https://thermoceram.fr/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/partner-thermoceram-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/partner-thermoceram-light.svg" /><img src="assets/partner-thermoceram-dark.svg" alt="Hardware partner: ThermoCeram, connected dry-inertia electric radiator for local thermal interoperability on the OpenBridge test bench (shipping in progress)" width="100%" /></picture></a>
 </p>
 
 <p align="center">
-  <sub>Newest partner: <a href="https://retrogear.gg/?ref=openbridge-github"><strong>RetroGear</strong></a>, a Netherlands-based Circular Tech specialist in retro gaming &amp; <a href="https://retrogear.gg/en/collections/emulation-handhelds?ref=openbridge-github">emulation handhelds</a>, sending returned Anbernic handheld units to the OpenBridge test bench (hardware on its way).</sub>
+  <sub>Newest partners: <a href="https://thermoceram.fr/"><strong>ThermoCeram</strong></a>, a French connected dry-inertia electric radiator on R&amp;D long-term loan for local thermal interoperability on the OpenBridge test bench (shipping Dec 2026, no test results claimed before arrival), alongside <a href="https://retrogear.gg/?ref=openbridge-github"><strong>RetroGear</strong></a>, a Netherlands-based Circular Tech specialist in retro gaming &amp; <a href="https://retrogear.gg/en/collections/emulation-handhelds?ref=openbridge-github">emulation handhelds</a> sending returned Anbernic handheld units (hardware on its way).</sub>
 </p>
 
 <p align="center">
