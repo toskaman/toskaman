@@ -71,7 +71,7 @@
       <br />
       <strong>Certiprof® AI Foundation Microcredential (AIFM™)</strong>
       <br />
-      <sub>Issued Dec 16, 2026 · Expires Dec 16, 2027</sub>
+      <sub>Issued Dec 16, 2026</sub>
       <br />
       <sub>Credential ID: <code>900004842</code></sub>
     </td>
