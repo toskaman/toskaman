@@ -55,13 +55,26 @@
 
 <br />
 
-<h3 align="center">Certification</h3>
+<h3 align="center">Certifications</h3>
 
-<p align="center">
-  <img src="assets/cert-rocm.png" width="140" alt="AMD ROCm Certified Associate" />
-  <br />
-  <strong>AMD ROCm™ Certified Associate</strong> · November 2026
-</p>
+<table align="center">
+  <tr>
+    <td align="center" width="280">
+      <img src="assets/cert-rocm.png" width="140" alt="AMD ROCm Certified Associate" />
+      <br />
+      <strong>AMD ROCm™ Certified Associate</strong>
+      <br />
+      <sub>November 2026</sub>
+    </td>
+    <td align="center" width="280">
+      <img src="assets/cert-certiprof-aifm.png" width="140" alt="Certiprof AI Foundation Microcredential (AIFM) Candidate 2026" />
+      <br />
+      <strong>Certiprof® AI Foundation (AIFM™) Candidate</strong>
+      <br />
+      <sub>2026</sub>
+    </td>
+  </tr>
+</table>
 
 <br />
 
