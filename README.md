@@ -67,11 +67,13 @@
       <sub>November 2026</sub>
     </td>
     <td align="center" width="280">
-      <img src="assets/cert-certiprof-aifm.png" width="140" alt="Certiprof AI Foundation Microcredential (AIFM) Candidate 2026" />
+      <img src="assets/cert-certiprof-aifm.png" width="140" alt="Certiprof AI Foundation Microcredential (AIFM)" />
       <br />
-      <strong>Certiprof® AI Foundation (AIFM™) Candidate</strong>
+      <strong>Certiprof® AI Foundation Microcredential (AIFM™)</strong>
       <br />
-      <sub>2026</sub>
+      <sub>Issued Dec 16, 2026 · Expires Dec 16, 2027</sub>
+      <br />
+      <sub>Credential ID: <code>900004842</code></sub>
     </td>
   </tr>
 </table>
