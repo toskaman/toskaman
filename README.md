@@ -3,7 +3,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/hero-light.svg" />
-      <img src="assets/hero-dark.svg" alt="MSDOS10 — Independent Systems & Applied AI Engineer" width="100%" />
+      <img src="assets/hero-dark.svg" alt="MSDOS10: Independent Systems & Applied AI Engineer" width="100%" />
     </picture>
   </a>
 </p>
@@ -38,9 +38,9 @@
   <br />
   <a href="https://www.kalea-informatique.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/partner-kalea-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/partner-kalea-light.svg" /><img src="assets/partner-kalea-dark.svg" alt="Hardware partner: Kalea Informatique, 7-port USB hub with an on/off button per port for the OpenBridge test bench" width="100%" /></picture></a>
   <br />
-  <a href="https://retrogear.gg/?ref=openbridge-github"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/partner-retrogear-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/partner-retrogear-light.svg" /><img src="assets/partner-retrogear-dark.svg" alt="Hardware partner: RetroGear, Netherlands-based Circular Tech specialist in retro gaming and emulation handhelds, sending returned Anbernic handheld units to the OpenBridge test bench (hardware on its way)" width="100%" /></picture></a>
+  <a href="https://retrogear.gg/?ref=openbridge-github"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/partner-retrogear-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/partner-retrogear-light.svg" /><img src="assets/partner-retrogear-dark.svg" alt="Hardware partner: RetroGear, Netherlands-based Circular Tech specialist in retro gaming and emulation handhelds, sending returned Anbernic handheld units to the OpenBridge test bench (PostNL LA081128279NL created Dec 21, 2026)" width="100%" /></picture></a>
   <br />
-  <a href="https://thermoceram.fr/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/partner-thermoceram-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/partner-thermoceram-light.svg" /><img src="assets/partner-thermoceram-dark.svg" alt="Hardware partner: ThermoCeram, connected dry-inertia electric radiator for local thermal interoperability on the OpenBridge test bench (shipping in progress)" width="100%" /></picture></a>
+  <a href="https://thermoceram.fr/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/partner-thermoceram-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/partner-thermoceram-light.svg" /><img src="assets/partner-thermoceram-dark.svg" alt="Hardware partner: ThermoCeram, connected dry-inertia electric radiator for local thermal interoperability on the OpenBridge test bench (Alice 2,000 W TC-AL2000H-W, GLS 00LJOUBN dispatched Dec 19, 2026)" width="100%" /></picture></a>
   <br />
   <a href="https://elmicro.com/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/partner-elmicro-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/partner-elmicro-light.svg" /><img src="assets/partner-elmicro-dark.svg" alt="Hardware partner: ELMICRO Computer (Germany), LAWICEL CANUSB USB-to-CAN adapter for OpenBridge Windows and Linux testing (hardware shipping via DHL)" width="100%" /></picture></a>
   <br />
@@ -48,7 +48,7 @@
 </p>
 
 <p align="center">
-  <sub>Newest partners: <a href="https://www.magedok.com/"><strong>Magedok</strong></a>, donating a 16-inch 2K industrial monitor permanently for OpenBridge continuous Windows and Linux CI/CD display automation testing (dispatched Dec 17, 2026 via Amazon Logistics <code>FR3310287056</code>, pending arrival, no test results claimed beforehand), alongside <a href="https://elmicro.com/"><strong>ELMICRO Computer</strong></a> (Germany), sending a <a href="https://www.canusb.com/">LAWICEL CANUSB</a> USB-to-CAN adapter from their Open-Source hardware pool via DHL for OpenBridge Windows and Linux testing (pending arrival, no test results claimed beforehand), <a href="https://thermoceram.fr/"><strong>ThermoCeram</strong></a>, a French connected dry-inertia electric radiator on R&amp;D long-term loan for local thermal interoperability on the OpenBridge test bench (shipping Dec 2026, no test results claimed before arrival), and <a href="https://retrogear.gg/?ref=openbridge-github"><strong>RetroGear</strong></a>, a Netherlands-based Circular Tech specialist in retro gaming &amp; <a href="https://retrogear.gg/en/collections/emulation-handhelds?ref=openbridge-github">emulation handhelds</a> sending returned Anbernic handheld units (hardware on its way).</sub>
+  <sub>Newest partners: <a href="https://www.magedok.com/"><strong>Magedok</strong></a>, donating a 16-inch 2K industrial monitor permanently for OpenBridge continuous Windows and Linux CI/CD display automation testing (dispatched Dec 17, 2026 via Amazon Logistics <code>FR3310287056</code>, pending arrival, no test results claimed beforehand), alongside <a href="https://elmicro.com/"><strong>ELMICRO Computer</strong></a> (Germany), sending a <a href="https://www.canusb.com/">LAWICEL CANUSB</a> USB-to-CAN adapter from their Open-Source hardware pool via DHL for OpenBridge Windows and Linux testing (pending arrival, no test results claimed beforehand), <a href="https://thermoceram.fr/"><strong>ThermoCeram</strong></a>, a French connected dry-inertia electric radiator on R&amp;D long-term loan for local thermal interoperability on the OpenBridge test bench (Alice 2,000 W TC-AL2000H-W, GLS 00LJOUBN dispatched Dec 19, 2026, no test results claimed before arrival), and <a href="https://retrogear.gg/?ref=openbridge-github"><strong>RetroGear</strong></a>, a Netherlands-based Circular Tech specialist in retro gaming &amp; <a href="https://retrogear.gg/en/collections/emulation-handhelds?ref=openbridge-github">emulation handhelds</a> sending returned Anbernic handheld units (PostNL LA081128279NL created Dec 21, 2026).</sub>
 </p>
 
 <p align="center">
@@ -86,15 +86,15 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/div-work-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/div-work-light.svg" />
-  <img src="assets/div-work-dark.svg" alt="01 — Selected Work" width="100%" />
+  <img src="assets/div-work-dark.svg" alt="01: Selected Work" width="100%" />
 </picture>
 
 <p align="center">
-  <a href="https://github.com/toskaman/openbridge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-openbridge-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-openbridge-light.svg" /><img src="assets/card-openbridge-dark.svg" alt="OpenBridge — Multi-transport device automation fabric" width="49%" /></picture></a>
-  <a href="https://github.com/toskaman/genesis-rt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-genesis-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-genesis-light.svg" /><img src="assets/card-genesis-dark.svg" alt="GENESIS RT — Intent-to-tested QNX-native machine software" width="49%" /></picture></a>
+  <a href="https://github.com/toskaman/openbridge"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-openbridge-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-openbridge-light.svg" /><img src="assets/card-openbridge-dark.svg" alt="OpenBridge: Multi-transport device automation fabric" width="49%" /></picture></a>
+  <a href="https://github.com/toskaman/genesis-rt"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-genesis-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-genesis-light.svg" /><img src="assets/card-genesis-dark.svg" alt="GENESIS RT: Intent-to-tested QNX-native machine software" width="49%" /></picture></a>
   <br />
-  <a href="https://github.com/toskaman/anticipate-codegeist-2026"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-anticipate-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-anticipate-light.svg" /><img src="assets/card-anticipate-dark.svg" alt="Anticipate — Decision firewall for risky Jira changes" width="49%" /></picture></a>
-  <a href="https://github.com/toskaman/OpenKF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-openkf-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-openkf-light.svg" /><img src="assets/card-openkf-dark.svg" alt="OpenKF — Modern 64-bit Killing Floor client in Rust" width="49%" /></picture></a>
+  <a href="https://github.com/toskaman/anticipate-codegeist-2026"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-anticipate-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-anticipate-light.svg" /><img src="assets/card-anticipate-dark.svg" alt="Anticipate: Decision firewall for risky Jira changes" width="49%" /></picture></a>
+  <a href="https://github.com/toskaman/OpenKF"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/card-openkf-dark.svg" /><source media="(prefers-color-scheme: light)" srcset="assets/card-openkf-light.svg" /><img src="assets/card-openkf-dark.svg" alt="OpenKF: Modern 64-bit Killing Floor client in Rust" width="49%" /></picture></a>
 </p>
 
 <p align="center">
@@ -113,7 +113,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/div-hackathons-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/div-hackathons-light.svg" />
-  <img src="assets/div-hackathons-dark.svg" alt="02 — Hackathons 2026" width="100%" />
+  <img src="assets/div-hackathons-dark.svg" alt="02: Hackathons 2026" width="100%" />
 </picture>
 
 <p align="center">
@@ -144,7 +144,7 @@
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/div-more-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/div-more-light.svg" />
-  <img src="assets/div-more-dark.svg" alt="03 — Systems & Tooling" width="100%" />
+  <img src="assets/div-more-dark.svg" alt="03: Systems & Tooling" width="100%" />
 </picture>
 
 <p align="center">
@@ -163,7 +163,7 @@
     <picture>
       <source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg" />
       <source media="(prefers-color-scheme: light)" srcset="assets/footer-light.svg" />
-      <img src="assets/footer-dark.svg" alt="Collaboration, Licensing & Systems R&D — toskaman5962+portfolio@gmail.com" width="100%" />
+      <img src="assets/footer-dark.svg" alt="Collaboration, Licensing & Systems R&D: toskaman5962+portfolio@gmail.com" width="100%" />
     </picture>
   </a>
 </p>
@@ -177,12 +177,12 @@
 <details>
 <summary>Licensing &amp; rights disclosure</summary>
 
-- **OpenBridge** — PolyForm Strict 1.0.0 on current main. That licence limits use.
-- **Anticipate** — proprietary, shared 50/50 with Orphee. A deal needs both holders. Write to `info@lepcpro.fr`.
-- **GENESIS RT** — Apache-2.0.
-- **REVERSA** — MIT.
-- **OpenKF** — GPL-3.0-or-later. The clean-room statement is the author's. Any acquisition needs an IP review, and the game itself is not mine to license.
-- **Orpane, Freenekit, BridgeWindows, RBX-Manager-2** — no licence file. Evaluation only, in writing.
+- **OpenBridge**: PolyForm Strict 1.0.0 on current main. That licence limits use.
+- **Anticipate**: proprietary, shared 50/50 with Orphee. A deal needs both holders. Write to `info@lepcpro.fr`.
+- **GENESIS RT**: Apache-2.0.
+- **REVERSA**: MIT.
+- **OpenKF**: GPL-3.0-or-later. The clean-room statement is the author's. Any acquisition needs an IP review, and the game itself is not mine to license.
+- **Orpane, Freenekit, BridgeWindows, RBX-Manager-2**: no licence file. Evaluation only, in writing.
 
 Nothing on this page is an offer to sell a right that is shared, missing, or someone else's.
 
